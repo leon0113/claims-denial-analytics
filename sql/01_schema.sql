@@ -90,3 +90,4 @@ CREATE TABLE
         patient_paid NUMERIC(12, 2) NOT NULL DEFAULT 0 CHECK (patient_paid >= 0),
         UNIQUE (claim_id, charge_id)
     );
+    

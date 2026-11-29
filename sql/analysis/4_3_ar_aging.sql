@@ -32,12 +32,12 @@ WHERE outstanding_amount > 0
 )
 
 SELECT claim_age,
-  COUNT(*),
-  SUM(outstanding_amount),
+  COUNT(*) AS "open_claims",
+  SUM(outstanding_amount) AS "outstanding",
   ROUND(SUM(outstanding_amount) * 100.0 / SUM(SUM(outstanding_amount)) OVER(), 2) AS "pct"
   FROM age_bucket
 GROUP BY claim_age
-ORDER BY claim_age
+ORDER BY claim_age;
 
 
 
@@ -67,7 +67,7 @@ SELECT payer_name,
   ROUND(COALESCE(SUM(outstanding_amount) FILTER (WHERE claim_age = '90+'), 0) * 100.0
         / SUM(outstanding_amount), 2) AS pct_over_90
 FROM age_bucket
-GROUP BY payer_name
+GROUP BY payer_name;
 
 
 --! Q4: days in A/R
