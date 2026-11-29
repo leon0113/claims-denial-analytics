@@ -9,7 +9,7 @@ from etl.simulate import simulate, check
 
 
 SQL_DIR = Path("sql")
-SQL_FILES = ["01_schema.sql", "02_seed_denial_reasons.sql"]
+SQL_FILES = ["01_schema.sql", "02_seed_denial_reasons.sql", "05_views.sql"]
 TABLES = ["dim_payer", "dim_patient", "dim_organization", "dim_provider", "dim_denial_reason", "fact_claims", "fact_claim_lines"]
 
 def split_sql(sql):

@@ -125,3 +125,5 @@ GROUP BY
     1
 ORDER BY
     pct_of_denials DESC;
+
+
