@@ -10,6 +10,8 @@ A hospital billing team loses money in two places: claims that insurers deny, an
 
 The data is synthetic (Synthea), and the denials are simulated. Details are in [Data and assumptions](#data-and-assumptions).
 
+**▶ [Watch the 4-minute walkthrough](LOOM_LINK)**: the dashboard, the work queue, a write-back and the daily email.
+
 ---
 
 ## What I found
@@ -58,8 +60,6 @@ Which suggests two fixes: submit on time and get authorization before the visit,
 | Workflow | Email |
 |---|---|
 | ![Workflow](docs/images/workflow.png) | ![Daily email](docs/images/daily-email.png) |
-
-Video walkthrough: _coming soon_
 
 ---
 
