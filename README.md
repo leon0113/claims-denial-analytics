@@ -10,8 +10,7 @@ A hospital billing team loses money in two places: claims that insurers deny, an
 
 The data is synthetic (Synthea), and the denials are simulated. Details are in [Data and assumptions](#data-and-assumptions).
 
-**▶ [Watch the 4-minute walkthrough](LOOM_LINK)**: the dashboard, the work queue, a write-back and the daily email.
-
+**▶ Video walkthrough: coming soon.** It covers the dashboard, the work queue, a write-back and the daily email.
 ---
 
 ## What I found
